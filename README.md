@@ -6,7 +6,9 @@ A small reflex game for Android in Kotlin and Jetpack Compose. Fruits appear on 
 
 ## Screenshots
 
-<!-- shots -->
+| Start | Playing | Result |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/start.png" width="220" alt="Start"> | <img src="docs/screenshots/playing.png" width="220" alt="Playing"> | <img src="docs/screenshots/result.png" width="220" alt="Result"> |
 
 ## How it works
 
