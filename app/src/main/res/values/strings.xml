@@ -1,11 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">CatchTheFruits</string>
-    <string name="score_value">Score: %1$d</string>
-    <string name="time_value">Time: %1$d</string>
-    <string name="fruit">Fruit</string>
-    <string name="yes">YES</string>
-    <string name="game_name">Catch The Fruits</string>
-    <string name="no">NO</string>
-    <string name="time_up">Time\'s up!</string>
-    <string name="game_over_message">Your score: %1$d\nWould you like to play again?</string>
+    <string name="app_name">Catch The Fruits</string>
+    <string name="time">Time: %1$d</string>
+    <string name="score">Score: %1$d</string>
+    <string name="rules">Tap each fruit before it is gone. You have %1$d seconds.</string>
+    <string name="result">You caught %1$d. Your best is %2$d.</string>
+    <string name="start">Start</string>
+    <string name="play_again">Play again</string>
+    <string name="apple">Apple</string>
+    <string name="bananas">Bananas</string>
+    <string name="cherry">Cherry</string>
+    <string name="grapes">Grapes</string>
+    <string name="kiwi">Kiwi</string>
+    <string name="orange">Orange</string>
+    <string name="pear">Pear</string>
+    <string name="strawberry">Strawberry</string>
+    <string name="watermelon">Watermelon</string>
 </resources>
